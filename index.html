@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dotawordle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <span class="logo-dota">DOTA</span><span class="logo-wordle">WORDLE</span>
+    </div>
+    <p class="subtitle">Adiviná el héroe de Dota 2</p>
+  </header>
+
+  <main>
+    <!-- Search -->
+    <div class="search-wrapper">
+      <div class="search-box" id="searchBox">
+        <input
+          type="text"
+          id="heroInput"
+          placeholder="Escribí un héroe..."
+          autocomplete="off"
+        />
+        <button id="guessBtn">Adivinar</button>
+      </div>
+      <ul id="autocompleteList" class="autocomplete-list hidden"></ul>
+    </div>
+
+    <!-- Column headers -->
+    <div class="grid-wrapper" id="gridWrapper">
+      <div class="grid-header">
+        <div class="col-hero">Héroe</div>
+        <div class="col-attr">Atributo</div>
+        <div class="col-attack">Ataque</div>
+        <div class="col-gender">Género</div>
+        <div class="col-roles">Roles</div>
+        <div class="col-complexity">Complejidad</div>
+      </div>
+      <div id="guessGrid"></div>
+    </div>
+
+    <!-- Win/Lose message -->
+    <div id="resultMsg" class="result-msg hidden"></div>
+  </main>
+
+  <script src="heroes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
